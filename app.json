@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "Ride",
+    "slug": "ride-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "rideapp",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sainath.rideapp",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Ride needs your location to record drives and show your travel map.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Ride uses background location to detect rides while your phone is in your pocket."
+      }
+    },
+    "android": {
+      "package": "com.sainath.rideapp",
+      "adaptiveIcon": {
+        "backgroundColor": "#E4F2EC",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ],
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-web-browser",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow Ride to detect drives in the background."
+        }
+      ]
+    ],
+    "extra": {
+      "supabaseUrl": "",
+      "supabaseAnonKey": "",
+      "googleWebClientId": "",
+      "googleIosClientId": "",
+      "googleAndroidClientId": ""
+    }
+  }
+}
