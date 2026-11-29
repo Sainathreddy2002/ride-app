@@ -39,3 +39,9 @@ Docs: https://docs.expo.dev/eas/index.md
 - If `ios/` and `android/` directories do not exist, they are generated (Continuous Native Generation). Never create or edit them by hand — configure native behavior in `app.json` and config plugins.
 - Expo Go only includes its bundled native modules. After adding a library with native code, the app needs a development build: `npx expo run:ios|android` locally, or `eas build --profile development`.
 - Prefer recommended Expo modules over third-party libraries, and check your available skills before adding dependencies. Docs: https://docs.expo.dev/versions/latest/index.md
+
+## Git attribution (hard rule)
+
+- Author and committer must be Sai’s personal identity only: `Sainath <sainathreddypala@gmail.com>` (GitHub `Sainathreddy2002`).
+- NEVER set Cursor, an agent, or `cursoragent` as author or committer.
+- NEVER add `Co-authored-by: Cursor`, `Made with Cursor`, or any agent trailer — before every commit and push, check `git log -1 --format='%B'` and strip if present.
