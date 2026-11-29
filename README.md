@@ -2,7 +2,7 @@
 
 Private-circle ride app (Expo + Supabase): Google sign-in, garage-first onboarding, background ride detect with **Keep?** confirm, manual Start/End fallback, private routes, and one map with routes/heatmap toggle.
 
-Product authority: Project store plan `docs/2026-11-29-1016-product-ride-app-v1-plan.md` (Ride app product brainstorm).
+Product authority: [`docs/2026-11-29-1016-product-ride-app-v1-plan.md`](docs/2026-11-29-1016-product-ride-app-v1-plan.md) (see also [`docs/README.md`](docs/README.md)).
 
 ## Open this folder
 
